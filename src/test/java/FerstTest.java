@@ -13,7 +13,7 @@ public class FerstTest {
 
         driver.get("https://www.selenium.dev/selenium/web/web-form.html");
 
-        System.out.println(driver.getTitle());
+        driver.getTitle();
 
         driver.manage().timeouts().implicitlyWait(Duration.ofMillis(500));
 
